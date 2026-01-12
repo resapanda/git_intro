@@ -1,2 +1,1 @@
 Haruka Banin
-7
